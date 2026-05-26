@@ -1,0 +1,9 @@
+{
+  "module": "TUNIDeviceControlManager",
+  "methods": [
+    {
+      "name": "getDeviceInfo",
+      "success": ["schema", "dps", "dpName", "devId", "productId", "pv", "localKey"]
+    }
+  ]
+}

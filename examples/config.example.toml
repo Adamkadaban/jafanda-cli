@@ -1,0 +1,7 @@
+[device]
+id = "your-device-id"
+ip = "192.0.2.10"
+protocol_version = "3.4"
+
+[capture]
+markers = ["login", "device_select", "fan_level"]

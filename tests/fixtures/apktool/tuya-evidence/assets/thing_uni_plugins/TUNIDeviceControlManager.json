@@ -1,0 +1,16 @@
+{
+  "methods": {
+    "getDeviceInfo": {
+      "success": {
+        "roomName": "string",
+        "schema": "array",
+        "dps": "object",
+        "dpName": "object",
+        "devId": "string",
+        "productId": "string",
+        "localKey": "string",
+        "pv": "string"
+      }
+    }
+  }
+}

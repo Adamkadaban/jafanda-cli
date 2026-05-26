@@ -1,0 +1,9 @@
+{
+  "device_id": "your-device-id",
+  "route": "example",
+  "dps": {
+    "2": 4,
+    "21": "great",
+    "102": 1
+  }
+}

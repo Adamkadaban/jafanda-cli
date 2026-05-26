@@ -1,0 +1,8 @@
+{
+  "activation": {
+    "devId": "string",
+    "productId": "string",
+    "localKey": "string",
+    "pv": "string"
+  }
+}

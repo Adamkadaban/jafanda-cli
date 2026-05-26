@@ -1,0 +1,9 @@
+{
+  "module": "TUNIActivationManager",
+  "methods": [
+    {
+      "name": "getActivatorDeviceInfo",
+      "success": ["devId", "localKey", "pv"]
+    }
+  ]
+}

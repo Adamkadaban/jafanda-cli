@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+
+# Local analysis state and secrets
+.jafanda/
+*.local.toml
+*.secrets.toml
+*.key
+*.pem
+*.pcap
+*.pcapng
+
+# Reverse-engineering scratch output
+references/
+*.apk
+*-apktool/
+*-jadx/
+decoded-apk/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

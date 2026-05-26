@@ -1,0 +1,19 @@
+{
+  "source": "public-tuya-local",
+  "confidence": "needs-live-confirmation",
+  "model": "Jafanda JF260S",
+  "product_id": "vpb3fd5rhtgd7b4t",
+  "dps": {
+    "1": "power",
+    "2": "pm25",
+    "3": "mode",
+    "5": "filter_life",
+    "7": "child_lock",
+    "8": "display_light",
+    "11": "filter_reset",
+    "21": "air_quality",
+    "101": "atmosphere_lamp",
+    "102": "wind_speed",
+    "103": "countdown"
+  }
+}

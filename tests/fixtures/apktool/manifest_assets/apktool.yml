@@ -1,0 +1,6 @@
+versionInfo:
+  versionCode: '3'
+  versionName: 1.0.2
+sdkInfo:
+  minSdkVersion: '23'
+  targetSdkVersion: '35'
